@@ -1,0 +1,14 @@
+.btn-neon {
+  background-color: #39ff14 !important;
+  border-color: #39ff14 !important;
+  color: #000000 !important;
+  box-shadow: 0 0 12px #39ff14, 0 0 28px #39ff14 !important;
+  font-weight: 700 !important;
+}
+
+.btn-neon:hover {
+  background-color: #2be00b !important;
+  border-color: #2be00b !important;
+  color: #000000 !important;
+  box-shadow: 0 0 18px #39ff14, 0 0 40px #39ff14 !important;
+}
